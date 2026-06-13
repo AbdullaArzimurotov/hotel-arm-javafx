@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.geometry.Insets?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.control.Button?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.control.ComboBox?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.control.Label?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.control.ScrollPane?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.image.ImageView?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.layout.BorderPane?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.layout.HBox?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.layout.Region?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.layout.StackPane?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.layout.VBox?>
+
+<!-- Izoh: FXML interfeys elementi belgilanadi. -->
+<BorderPane prefHeight="900.0" prefWidth="1440.0" styleClass="app-root"
+            stylesheets="@../css/style.css"
+            xmlns="http://javafx.com/javafx/17.0.2"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.hotel.arm.controller.MainController">
+    <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+    <left>
+        <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+        <VBox prefWidth="260.0" spacing="16.0" styleClass="sidebar">
+            <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+            <padding>
+                <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                <Insets bottom="22.0" left="18.0" right="18.0" top="22.0"/>
+            <!-- Izoh: FXML elementi yopiladi. -->
+            </padding>
+            <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+            <VBox spacing="8.0" styleClass="sidebar-brand-card">
+                <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                <ImageView fx:id="sidebarProfileImage" fitHeight="54.0" fitWidth="54.0" preserveRatio="true" styleClass="sidebar-avatar"/>
+                <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                <Label styleClass="brand-title" text="%app.title"/>
+                <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                <Label styleClass="sidebar-caption" text="%user.current"/>
+                <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                <Label fx:id="userLabel" styleClass="sidebar-user"/>
+            <!-- Izoh: FXML elementi yopiladi. -->
+            </VBox>
+            <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+            <VBox spacing="10.0" styleClass="sidebar-nav">
+                <!-- Izoh: Tugma elementi yaratiladi. -->
+                <Button fx:id="roomsButton" maxWidth="Infinity" onAction="#openRooms" styleClass="nav-button" text="%nav.rooms.icon"/>
+                <!-- Izoh: Tugma elementi yaratiladi. -->
+                <Button fx:id="guestsButton" maxWidth="Infinity" onAction="#openGuests" styleClass="nav-button" text="%nav.guests.icon"/>
+                <!-- Izoh: Tugma elementi yaratiladi. -->
+                <Button fx:id="bookingButton" maxWidth="Infinity" onAction="#openBooking" styleClass="nav-button" text="%nav.booking.icon"/>
+                <!-- Izoh: Tugma elementi yaratiladi. -->
+                <Button fx:id="checkInButton" maxWidth="Infinity" onAction="#openCheckIn" styleClass="nav-button" text="%nav.checkin.icon"/>
+                <!-- Izoh: Tugma elementi yaratiladi. -->
+                <Button fx:id="servicesButton" maxWidth="Infinity" onAction="#openServices" styleClass="nav-button" text="%nav.services.icon"/>
+                <!-- Izoh: Tugma elementi yaratiladi. -->
+                <Button fx:id="billingButton" maxWidth="Infinity" onAction="#openBilling" styleClass="nav-button" text="%nav.checkout.icon"/>
+                <!-- Izoh: Tugma elementi yaratiladi. -->
+                <Button fx:id="profileButton" maxWidth="Infinity" onAction="#openProfile" styleClass="nav-button" text="%nav.profile.icon"/>
+            <!-- Izoh: FXML elementi yopiladi. -->
+            </VBox>
+            <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+            <Region VBox.vgrow="ALWAYS"/>
+            <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+            <VBox styleClass="sidebar-footer">
+                <!-- Izoh: Tugma elementi yaratiladi. -->
+                <Button maxWidth="Infinity" onAction="#logout" styleClass="logout-button" text="%nav.logout.icon"/>
+            <!-- Izoh: FXML elementi yopiladi. -->
+            </VBox>
+        <!-- Izoh: FXML elementi yopiladi. -->
+        </VBox>
+    <!-- Izoh: FXML elementi yopiladi. -->
+    </left>
+    <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+    <top>
+        <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+        <HBox alignment="CENTER_LEFT" spacing="12.0" styleClass="topbar">
+            <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+            <padding>
+                <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                <Insets bottom="16.0" left="26.0" right="26.0" top="16.0"/>
+            <!-- Izoh: FXML elementi yopiladi. -->
+            </padding>
+            <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+            <Label fx:id="pageTitleLabel" styleClass="page-title"/>
+            <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+            <Region HBox.hgrow="ALWAYS"/>
+            <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+            <Label styleClass="muted-text" text="%language"/>
+            <!-- Izoh: Tanlash elementi yaratiladi. -->
+            <ComboBox fx:id="languageSelector" prefWidth="90.0"/>
+        <!-- Izoh: FXML elementi yopiladi. -->
+        </HBox>
+    <!-- Izoh: FXML elementi yopiladi. -->
+    </top>
+    <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+    <center>
+        <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+        <ScrollPane fitToWidth="true" hbarPolicy="NEVER" styleClass="app-scroll" vbarPolicy="AS_NEEDED">
+            <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+            <content>
+                <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                <StackPane fx:id="contentBox" minHeight="760.0" styleClass="content-pane page-host"/>
+            <!-- Izoh: FXML elementi yopiladi. -->
+            </content>
+        <!-- Izoh: FXML elementi yopiladi. -->
+        </ScrollPane>
+    <!-- Izoh: FXML elementi yopiladi. -->
+    </center>
+<!-- Izoh: FXML elementi yopiladi. -->
+</BorderPane>

@@ -1,0 +1,6 @@
+task mode: create
+primary deck-profile: engineering-platform
+secondary gates: template structure from sample deck; white background only
+required proof objects: architecture, database models, use-case diagram, Maven/project structure, test plan
+asset requirements: user-provided model images and project report assets
+QA gates: 20 slides, Russian text, white background, no text overflow, readable diagrams

@@ -1,0 +1,847 @@
+/* Izoh: Uslub bloki boshlanadi. */
+.root {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-family: "Segoe UI", "Roboto", "Arial", sans-serif;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-size: 14px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: #f5f7fb;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: #1f2937;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.app-root {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: #f5f7fb;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.login-root {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: linear-gradient(to bottom right, #eef7f6 0%, #f6f8fb 52%, #f2f5ff 100%);
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.login-card {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: white;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-radius: 18px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-color: #e2e8f0;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-radius: 18px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-effect: dropshadow(gaussian, rgba(31, 41, 55, 0.14), 30, 0.18, 0, 14);
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.login-eyebrow {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-size: 12px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-weight: 800;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: #0f766e;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.login-title {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-size: 30px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-weight: 800;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: #111827;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.sidebar {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: linear-gradient(to bottom, #1f2937 0%, #233246 100%);
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-color: transparent rgba(255, 255, 255, 0.08) transparent transparent;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-width: 0 1 0 0;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.sidebar-brand-card {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-radius: 14px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-color: rgba(255, 255, 255, 0.11);
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-radius: 14px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-padding: 16 14 16 14;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.sidebar-nav {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-padding: 2 0 0 0;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.sidebar-footer {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-padding: 8 0 0 0;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.brand-title {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-size: 20px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-weight: 800;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: white;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-wrap-text: true;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.sidebar-caption {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: #cbd5e1;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-size: 12px;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.sidebar-user {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: white;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-size: 15px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-weight: 800;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.sidebar-avatar {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-radius: 12px;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: CSS qoidasi belgilanadi. */
+.nav-button,
+/* Izoh: Uslub bloki boshlanadi. */
+.logout-button {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: transparent;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: #edf2f7;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-alignment: CENTER_LEFT;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-padding: 12 14 12 16;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-radius: 10px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-color: transparent;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-width: 1px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-radius: 10px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-size: 14px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-weight: 700;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-cursor: hand;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.nav-button:hover {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: rgba(255, 255, 255, 0.10);
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub xossasi belgilanadi. */
+.nav-button:focused,
+/* Izoh: Uslub bloki boshlanadi. */
+.logout-button:focused {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-color: rgba(94, 234, 212, 0.72);
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.nav-button-active {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: rgba(20, 184, 166, 0.20);
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-color: transparent transparent transparent #2dd4bf;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-width: 0 0 0 4;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: white;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.nav-button-active:hover {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: rgba(20, 184, 166, 0.26);
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.logout-button {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.logout-button:hover {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: rgba(239, 68, 68, 0.22);
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.topbar {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: white;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-color: transparent transparent #e5e7eb transparent;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-width: 0 0 1 0;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.page-title {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-size: 28px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-weight: 800;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: #111827;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.content-pane {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: #f5f7fb;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.app-scroll {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: transparent;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-color: transparent;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.app-scroll > .viewport {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: #f5f7fb;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub xossasi belgilanadi. */
+.app-scroll .scroll-bar:vertical,
+/* Izoh: Uslub bloki boshlanadi. */
+.app-scroll .scroll-bar:horizontal {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: transparent;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.page-host {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: transparent;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: CSS qoidasi belgilanadi. */
+.page,
+/* Izoh: Uslub bloki boshlanadi. */
+.dashboard-page {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: transparent;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: CSS qoidasi belgilanadi. */
+.dashboard-card,
+/* Izoh: CSS qoidasi belgilanadi. */
+.form-panel,
+/* Izoh: CSS qoidasi belgilanadi. */
+.toolbar-panel,
+/* Izoh: CSS qoidasi belgilanadi. */
+.table-panel,
+/* Izoh: CSS qoidasi belgilanadi. */
+.history-panel,
+/* Izoh: CSS qoidasi belgilanadi. */
+.detail-panel,
+/* Izoh: Uslub bloki boshlanadi. */
+.titled-pane > .content {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: white;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-radius: 12px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-color: #e2e8f0;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-radius: 12px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.06), 16, 0.12, 0, 6);
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: CSS qoidasi belgilanadi. */
+.dashboard-card,
+/* Izoh: CSS qoidasi belgilanadi. */
+.toolbar-panel,
+/* Izoh: CSS qoidasi belgilanadi. */
+.table-panel,
+/* Izoh: CSS qoidasi belgilanadi. */
+.history-panel,
+/* Izoh: CSS qoidasi belgilanadi. */
+.detail-panel,
+/* Izoh: Uslub bloki boshlanadi. */
+.form-panel {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-padding: 16px;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.toolbar-panel {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: linear-gradient(to right, #ffffff, #f8fbff);
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.history-panel {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-color: #dbeafe;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.detail-panel {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-color: #ccfbf1;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.section-header {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-padding: 0 0 6 0;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.section-title {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-size: 16px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-weight: 800;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: #111827;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: CSS qoidasi belgilanadi. */
+.section-subtitle,
+/* Izoh: Uslub bloki boshlanadi. */
+.muted-text {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: #64748b;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.section-subtitle {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-size: 12px;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.field-label {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-size: 12px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-weight: 800;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: #475569;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.actions-row {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-padding: 4 0 0 0;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.metric-chip {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: #ecfeff;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-radius: 999px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-color: #a5f3fc;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-radius: 999px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-padding: 5 10 5 10;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: #0f766e;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-size: 12px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-weight: 800;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.titled-pane {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: #111827;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.titled-pane > .title {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: white;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-radius: 12px 12px 0 0;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-color: #e2e8f0;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-radius: 12px 12px 0 0;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-padding: 11 14 11 14;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.titled-pane > .title > .text {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-weight: 800;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.button {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: #eef2f7;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: #26334d;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-weight: 800;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-radius: 9px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-color: transparent;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-radius: 9px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-padding: 9 15 9 15;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-min-height: 38px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-cursor: hand;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.button:hover {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: #e2e8f0;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.primary-button {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: linear-gradient(to bottom, #14b8a6, #0f766e);
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: white;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.primary-button:hover {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: linear-gradient(to bottom, #0d9488, #0f766e);
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.danger-button {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: #fee2e2;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: #b91c1c;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.danger-button:hover {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: #fecaca;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: CSS qoidasi belgilanadi. */
+.text-field,
+/* Izoh: CSS qoidasi belgilanadi. */
+.password-field,
+/* Izoh: CSS qoidasi belgilanadi. */
+.combo-box,
+/* Izoh: CSS qoidasi belgilanadi. */
+.date-picker,
+/* Izoh: Uslub bloki boshlanadi. */
+.spinner {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-radius: 9px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-radius: 9px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-color: #cbd5e1;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: white;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-min-height: 40px;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: CSS qoidasi belgilanadi. */
+.text-field,
+/* Izoh: Uslub bloki boshlanadi. */
+.password-field {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-padding: 9 12 9 12;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: CSS qoidasi belgilanadi. */
+.combo-box,
+/* Izoh: CSS qoidasi belgilanadi. */
+.date-picker,
+/* Izoh: Uslub bloki boshlanadi. */
+.spinner {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-padding: 0;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.combo-box .list-cell {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-padding: 8 12 8 12;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.date-picker .text-field {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: transparent;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-color: transparent;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-effect: none;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-padding: 8 10 8 10;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.date-picker .arrow-button {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: #eef2f7;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-radius: 0 9px 9px 0;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-padding: 0 11 0 11;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.spinner .text-field {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: transparent;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-color: transparent;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-effect: none;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub xossasi belgilanadi. */
+.text-field:focused,
+/* Izoh: Uslub xossasi belgilanadi. */
+.password-field:focused,
+/* Izoh: Uslub xossasi belgilanadi. */
+.combo-box:focused,
+/* Izoh: Uslub xossasi belgilanadi. */
+.date-picker:focused,
+/* Izoh: Uslub bloki boshlanadi. */
+.spinner:focused {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-color: #14b8a6;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-effect: dropshadow(gaussian, rgba(20, 184, 166, 0.18), 12, 0.10, 0, 2);
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.xato {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-color: #ef4444;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-width: 2px;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.table-view {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: white;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-color: #dbe3ee;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-radius: 10px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-radius: 10px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-effect: none;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.table-view .column-header-background {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: linear-gradient(to right, #1f2937, #0f766e);
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-radius: 10px 10px 0 0;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: CSS qoidasi belgilanadi. */
+.table-view .column-header,
+/* Izoh: Uslub bloki boshlanadi. */
+.table-view .filler {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: transparent;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-size: 38px;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.table-view .column-header .label {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: white;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-size: 13px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-weight: 800;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.table-row-cell {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-cell-size: 40px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-color: transparent transparent #edf2f7 transparent;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-width: 0 0 1 0;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.table-row-cell:odd {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: #fbfdff;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.table-row-cell:even {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: white;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.table-row-cell:hover {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: #f0fdfa;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.table-row-cell:selected {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: #ccfbf1;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: #111827;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.table-view .placeholder .label {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: #64748b;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-size: 14px;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.status-free {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: #ecfdf5;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.status-occupied {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: #fef2f2;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.status-booked {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: #eff6ff;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.detail-title {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-size: 16px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-weight: 800;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: #111827;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.detail-label {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-size: 12px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-weight: 800;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: #64748b;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.detail-value {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-size: 14px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: #111827;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.split-pane {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: transparent;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-padding: 0;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.split-pane > .split-pane-divider {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: transparent;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-padding: 0 4 0 4;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.total-label {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-size: 22px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-weight: 800;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: #0f766e;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.login-db-row {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-padding: 4 0 0 0;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.avatar-frame {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-color: linear-gradient(to bottom right, #ecfeff, #f8fafc);
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-background-radius: 14px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-color: #ccfbf1;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-border-radius: 14px;
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.profile-photo {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.16), 14, 0.14, 0, 5);
+/* Izoh: Uslub bloki tugaydi. */
+}
+
+/* Izoh: Uslub bloki boshlanadi. */
+.avatar-placeholder {
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-size: 52px;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-font-weight: 800;
+    /* Izoh: Uslub xossasi belgilanadi. */
+    -fx-text-fill: #0f766e;
+/* Izoh: Uslub bloki tugaydi. */
+}

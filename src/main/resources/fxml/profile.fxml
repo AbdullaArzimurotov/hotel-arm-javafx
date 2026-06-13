@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.geometry.Insets?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.control.Button?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.control.Label?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.control.PasswordField?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.control.TextField?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.image.ImageView?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.layout.ColumnConstraints?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.layout.GridPane?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.layout.HBox?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.layout.Region?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.layout.StackPane?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.layout.VBox?>
+
+<!-- Izoh: FXML interfeys elementi belgilanadi. -->
+<VBox spacing="18.0" styleClass="dashboard-page"
+      stylesheets="@../css/style.css"
+      xmlns="http://javafx.com/javafx/17.0.2"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.hotel.arm.controller.ProfileController">
+    <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+    <padding>
+        <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+        <Insets bottom="22.0" left="22.0" right="22.0" top="22.0"/>
+    <!-- Izoh: FXML elementi yopiladi. -->
+    </padding>
+
+    <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+    <HBox spacing="16.0">
+        <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+        <VBox prefWidth="360.0" spacing="14.0" styleClass="dashboard-card">
+            <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+            <HBox alignment="CENTER_LEFT" styleClass="section-header">
+                <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                <Label styleClass="section-title" text="%profile.photo"/>
+            <!-- Izoh: FXML elementi yopiladi. -->
+            </HBox>
+            <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+            <StackPane prefHeight="190.0" styleClass="avatar-frame">
+                <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                <ImageView fx:id="profileImage" fitHeight="144.0" fitWidth="144.0" preserveRatio="true" styleClass="profile-photo"/>
+                <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                <Label fx:id="photoInitialLabel" styleClass="avatar-placeholder"/>
+            <!-- Izoh: FXML elementi yopiladi. -->
+            </StackPane>
+            <!-- Izoh: Matn kiritish maydoni yaratiladi. -->
+            <TextField fx:id="photoField" promptText="%profile.photo.path"/>
+            <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+            <HBox alignment="CENTER_RIGHT" spacing="8.0">
+                <!-- Izoh: Tugma elementi yaratiladi. -->
+                <Button onAction="#choosePhoto" text="%profile.choose_photo"/>
+            <!-- Izoh: FXML elementi yopiladi. -->
+            </HBox>
+        <!-- Izoh: FXML elementi yopiladi. -->
+        </VBox>
+
+        <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+        <VBox spacing="12.0" styleClass="dashboard-card" HBox.hgrow="ALWAYS">
+            <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+            <HBox alignment="CENTER_LEFT" styleClass="section-header">
+                <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                <Label styleClass="section-title" text="%profile.account"/>
+                <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                <Region HBox.hgrow="ALWAYS"/>
+            <!-- Izoh: FXML elementi yopiladi. -->
+            </HBox>
+            <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+            <GridPane hgap="12.0" vgap="10.0">
+                <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                <columnConstraints>
+                    <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                    <ColumnConstraints minWidth="130.0"/>
+                    <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                    <ColumnConstraints hgrow="ALWAYS" minWidth="260.0"/>
+                <!-- Izoh: FXML elementi yopiladi. -->
+                </columnConstraints>
+                <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                <Label styleClass="field-label" text="%profile.login" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                <!-- Izoh: Matn kiritish maydoni yaratiladi. -->
+                <TextField fx:id="loginField" maxWidth="Infinity" promptText="%profile.login" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+                <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                <Label styleClass="field-label" text="%profile.name" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                <!-- Izoh: Matn kiritish maydoni yaratiladi. -->
+                <TextField fx:id="nameField" maxWidth="Infinity" promptText="%profile.name" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+            <!-- Izoh: FXML elementi yopiladi. -->
+            </GridPane>
+            <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+            <HBox alignment="CENTER_RIGHT" spacing="8.0" styleClass="actions-row">
+                <!-- Izoh: Tugma elementi yaratiladi. -->
+                <Button onAction="#saveProfile" styleClass="primary-button" text="%profile.save"/>
+            <!-- Izoh: FXML elementi yopiladi. -->
+            </HBox>
+        <!-- Izoh: FXML elementi yopiladi. -->
+        </VBox>
+    <!-- Izoh: FXML elementi yopiladi. -->
+    </HBox>
+
+    <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+    <VBox spacing="12.0" styleClass="history-panel">
+        <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+        <HBox alignment="CENTER_LEFT" styleClass="section-header">
+            <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+            <Label styleClass="section-title" text="%profile.security"/>
+        <!-- Izoh: FXML elementi yopiladi. -->
+        </HBox>
+        <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+        <GridPane hgap="12.0" vgap="10.0">
+            <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+            <columnConstraints>
+                <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                <ColumnConstraints minWidth="170.0"/>
+                <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                <ColumnConstraints hgrow="ALWAYS" minWidth="280.0"/>
+                <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                <ColumnConstraints minWidth="170.0"/>
+                <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                <ColumnConstraints hgrow="ALWAYS" minWidth="280.0"/>
+            <!-- Izoh: FXML elementi yopiladi. -->
+            </columnConstraints>
+            <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+            <Label styleClass="field-label" text="%profile.old_password" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+            <!-- Izoh: Matn kiritish maydoni yaratiladi. -->
+            <PasswordField fx:id="oldPasswordField" maxWidth="Infinity" promptText="%profile.old_password" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+            <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+            <Label styleClass="field-label" text="%profile.new_password" GridPane.columnIndex="2" GridPane.rowIndex="0"/>
+            <!-- Izoh: Matn kiritish maydoni yaratiladi. -->
+            <PasswordField fx:id="newPasswordField" maxWidth="Infinity" promptText="%profile.new_password" GridPane.columnIndex="3" GridPane.rowIndex="0"/>
+            <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+            <Label styleClass="field-label" text="%profile.repeat_password" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+            <!-- Izoh: Matn kiritish maydoni yaratiladi. -->
+            <PasswordField fx:id="repeatPasswordField" maxWidth="Infinity" promptText="%profile.repeat_password" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+        <!-- Izoh: FXML elementi yopiladi. -->
+        </GridPane>
+        <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+        <HBox alignment="CENTER_RIGHT" spacing="8.0" styleClass="actions-row">
+            <!-- Izoh: Tugma elementi yaratiladi. -->
+            <Button onAction="#updatePassword" styleClass="primary-button" text="%profile.password.update"/>
+        <!-- Izoh: FXML elementi yopiladi. -->
+        </HBox>
+    <!-- Izoh: FXML elementi yopiladi. -->
+    </VBox>
+<!-- Izoh: FXML elementi yopiladi. -->
+</VBox>

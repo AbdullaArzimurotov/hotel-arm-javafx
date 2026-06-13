@@ -1,0 +1,128 @@
+@startuml
+title Java entity klasslar modeli - uz.hotel.arm.model
+
+left to right direction
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam roundcorner 10
+hide empty methods
+
+package "uz.hotel.arm.model" {
+  class Mehmon {
+    - id : int
+    - fio : String
+    - passportMalumoti : String
+    - telefonRaqami : String
+    - xonaRaqami : String
+    - xonaTuri : String
+    - xonaHolati : String
+  }
+
+  class Xona {
+    - id : int
+    - xonaRaqami : int
+    - turi : String
+    - kunlikNarx : BigDecimal
+    - holati : String
+    - boglanganMehmon : String
+    - boglanishDavri : String
+  }
+
+  class BandQilish {
+    - id : int
+    - mehmonId : int
+    - xonaId : int
+    - boshlanishSanasi : LocalDate
+    - tugashSanasi : LocalDate
+    - holati : String
+    - mehmonFio : String
+    - passportMalumoti : String
+    - telefonRaqami : String
+    - xonaRaqami : int
+    - xonaTuri : String
+  }
+
+  class Turar {
+    - id : int
+    - mehmonId : int
+    - xonaId : int
+    - kirishVaqti : LocalDateTime
+    - chiqishVaqti : LocalDateTime
+    - umumiyNarx : BigDecimal
+    - mehmonFio : String
+    - passportMalumoti : String
+    - xonaRaqami : int
+    - xonaTuri : String
+    - kunlikNarx : BigDecimal
+  }
+
+  class Xizmat {
+    - id : int
+    - xizmatNomi : String
+    - narx : BigDecimal
+  }
+
+  class KorsatilganXizmat {
+    - id : int
+    - turarId : int
+    - xizmatId : int
+    - miqdor : int
+    - xizmatNomi : String
+  }
+
+  class AdminProfile {
+    - id : int
+    - login : String
+    - passwordHash : String
+    - displayName : String
+    - photoPath : String
+  }
+
+  class HisobQatori <<DTO>> {
+    - nomi : String
+    - miqdor : int
+    - narx : BigDecimal
+    - jami : BigDecimal
+  }
+}
+
+BandQilish --> Mehmon : mehmonId
+BandQilish --> Xona : xonaId
+
+Turar --> Mehmon : mehmonId
+Turar --> Xona : xonaId
+
+KorsatilganXizmat --> Turar : turarId
+KorsatilganXizmat --> Xizmat : xizmatId
+
+HisobQatori ..> Turar : yashash hisobi
+HisobQatori ..> Xizmat : xizmat satri
+
+AdminProfile ..> BandQilish : admin amallari
+AdminProfile ..> Turar : admin amallari
+AdminProfile ..> Xizmat : admin amallari
+
+note right of Mehmon
+xonaRaqami, xonaTuri va xonaHolati
+DAO JOIN natijasida jadvalda ko'rsatish
+uchun to'ldiriladigan maydonlar.
+end note
+
+note right of BandQilish
+Jadval ustunlari bilan birga
+UI uchun mehmon va xona ma'lumotlari
+ham saqlanadi.
+end note
+
+note bottom of HisobQatori
+Alohida jadval emas.
+Hisob oynasidagi satrni ifodalaydi.
+end note
+
+note bottom of AdminProfile
+admin_profillar jadvali bilan mos.
+Login, parol xeshi, nom va profil rasmi
+dastur ichidagi profil oynasida o'zgaradi.
+end note
+
+@enduml

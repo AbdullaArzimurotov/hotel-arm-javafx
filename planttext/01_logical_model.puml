@@ -1,0 +1,105 @@
+@startuml
+title Logik ma'lumotlar modeli - ARM Administratori Gostinitsy
+
+left to right direction
+skinparam linetype ortho
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam roundcorner 12
+hide circle
+
+entity "Mehmon / Гость" as Guest {
+  * Mehmon identifikatori
+  --
+  F.I.O
+  Pasport ma'lumotlari
+  Telefon raqami
+}
+
+entity "Xona / Номер" as Room {
+  * Xona identifikatori
+  --
+  Xona raqami
+  Xona turi
+  Kunlik narx
+  Xona holati
+}
+
+entity "Bron / Бронирование" as Booking {
+  * Bron identifikatori
+  --
+  Boshlanish sanasi
+  Tugash sanasi
+  Bron holati
+}
+
+entity "Yashash / Проживание" as Stay {
+  * Yashash identifikatori
+  --
+  Kirish vaqti
+  Chiqish vaqti
+  Umumiy summa
+}
+
+entity "Xizmat / Услуга" as Service {
+  * Xizmat identifikatori
+  --
+  Xizmat nomi
+  Xizmat narxi
+}
+
+entity "Ko'rsatilgan xizmat" as ProvidedService {
+  * Yozuv identifikatori
+  --
+  Xizmat miqdori
+}
+
+entity "Audit jurnali" as AuditLog {
+  * Audit identifikatori
+  --
+  Jadval nomi
+  Amal turi
+  Foydalanuvchi
+  Vaqt
+  Tavsif
+}
+
+entity "Admin profili" as AdminProfile {
+  * Admin identifikatori
+  --
+  Login
+  Parol xeshi
+  Ko'rinadigan nom
+  Profil rasmi manzili
+  Yangilangan vaqt
+}
+
+Guest ||--o{ Booking : bron qiladi
+Room ||--o{ Booking : bron qilinadi
+
+Guest ||--o{ Stay : yashaydi
+Room ||--o{ Stay : beriladi
+
+Stay ||--o{ ProvidedService : xizmat oladi
+Service ||--o{ ProvidedService : ko'rsatiladi
+
+AdminProfile .. AuditLog : foydalanuvchi sifatida yoziladi
+
+note right of Booking
+Bron faqat tanlangan sana oralig'i
+va xona turi bo'yicha tekshiriladi.
+end note
+
+note right of AuditLog
+Texnik obyekt: dasturdagi muhim
+INSERT / UPDATE / DELETE amallarini saqlaydi.
+end note
+
+note bottom of AdminProfile
+Admin dastur ichida login, parol,
+nom va profil rasmini o'zgartiradi.
+Audit jadvalidagi foydalanuvchi maydoni
+admin loginini matn sifatida saqlaydi.
+end note
+
+@enduml

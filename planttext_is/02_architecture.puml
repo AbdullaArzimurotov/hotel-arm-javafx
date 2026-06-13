@@ -1,0 +1,22 @@
+@startuml
+left to right direction
+skinparam shadowing false
+skinparam componentStyle rectangle
+
+actor "Администратор" as Admin
+component "Форма авторизации" as Login
+component "Главное окно" as Main
+component "Модули приложения" as Modules
+component "DAO-слой JDBC" as DAO
+component "Функции БД" as DbFunctions
+database "PostgreSQL hotel_arm" as DbCore
+
+Admin --> Login
+Login --> DbCore : аутентификация
+Login --> Main : успешный вход
+Main --> Modules
+Modules --> DAO : SQL-запросы
+DAO --> DbCore : CRUD и аудит
+DAO --> DbFunctions : вызов server logic
+DbFunctions --> DbCore
+@enduml

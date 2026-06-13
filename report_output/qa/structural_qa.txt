@@ -1,0 +1,28 @@
+DOCX: D:\МиВЛГУ\РКПП\KURS ISHI\Yangi kurs ishi (2)\Yangi kurs ishi\report_output\Пояснительная_записка_Арзимуротов_АМ.docx
+File size: 504550 bytes
+Paragraphs: 440
+Headings: 67
+Tables: 10
+Images: 6
+Sections: 2
+Manual page breaks: 58
+Media files in DOCX: 6
+Contains Аннотация: True
+Contains Содержание: True
+Contains Введение: True
+Contains 1 Анализ технического задания: True
+Contains 2 Проектирование информационной системы: True
+Contains 3 Реализация приложения: True
+Contains 4 Документация по проекту: True
+Contains 5 Тестирование: True
+Contains Заключение: True
+Contains Библиография: True
+Contains Приложение А: True
+Contains Annotation: True
+Contains GitHub: True
+Contains JavaFX: True
+Contains PostgreSQL: True
+Contains Maven: True
+Contains JUnit: True
+Contains TestFX: True
+Render QA: skipped; LibreOffice/soffice is not available in this environment, render_docx.py failed with WinError 2.

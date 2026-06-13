@@ -1,0 +1,77 @@
+@startuml
+left to right direction
+skinparam linetype ortho
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam roundcorner 12
+hide circle
+
+entity "Гость" as Guest {
+  * Идентификатор гостя
+  --
+  ФИО
+  Паспортные данные
+  Телефон
+}
+
+entity "Номер" as Room {
+  * Идентификатор номера
+  --
+  Номер комнаты
+  Тип номера
+  Стоимость за сутки
+  Статус
+}
+
+entity "Бронирование" as Booking {
+  * Идентификатор бронирования
+  --
+  Дата начала
+  Дата окончания
+  Статус
+}
+
+entity "Проживание" as Stay {
+  * Идентификатор проживания
+  --
+  Дата и время заезда
+  Дата и время выезда
+  Итоговая стоимость
+}
+
+entity "Услуга" as Service {
+  * Идентификатор услуги
+  --
+  Название
+  Стоимость
+}
+
+entity "Оказанная услуга" as ProvidedService {
+  * Идентификатор записи
+  --
+  Количество
+}
+
+entity "Журнал аудита" as AuditLog {
+  * Идентификатор записи
+  --
+  Таблица
+  Операция
+  Пользователь
+  Время
+  Описание
+}
+
+Guest ||--o{ Booking : оформляет
+Room ||--o{ Booking : резервируется
+Guest ||--o{ Stay : проживает
+Room ||--o{ Stay : используется
+Stay ||--o{ ProvidedService : включает
+Service ||--o{ ProvidedService : содержит
+
+note right of AuditLog
+Техническая сущность,
+фиксирующая действия
+пользователя.
+end note
+@enduml

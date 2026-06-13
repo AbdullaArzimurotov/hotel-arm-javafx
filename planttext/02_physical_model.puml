@@ -1,0 +1,124 @@
+@startuml
+title Fizik ma'lumotlar modeli - PostgreSQL hotel_arm
+
+left to right direction
+skinparam linetype ortho
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam roundcorner 10
+hide circle
+
+entity "mehmonlar" as mehmonlar {
+  * id_guest : SERIAL <<PK>>
+  --
+  * fio : VARCHAR(255) <<NOT NULL>>
+  * passport_data : VARCHAR(50) <<NOT NULL, UNIQUE>>
+  phone_number : VARCHAR(20)
+}
+
+entity "xonalar" as xonalar {
+  * id_room : SERIAL <<PK>>
+  --
+  * room_number : INT <<NOT NULL, UNIQUE>>
+  * type : VARCHAR(50) <<NOT NULL>>
+  * price_per_day : DECIMAL(10,2) <<NOT NULL>>
+  * status : VARCHAR(20) <<NOT NULL>> = 'свободен'
+}
+
+entity "band_qilishlar" as band_qilishlar {
+  * id_booking : SERIAL <<PK>>
+  --
+  id_guest : INT <<FK>>
+  id_room : INT <<FK>>
+  * start_date : DATE <<NOT NULL>>
+  * end_date : DATE <<NOT NULL>>
+  * status : VARCHAR(20) <<NOT NULL>> = 'активно'
+}
+
+entity "turarlar" as turarlar {
+  * id_stay : SERIAL <<PK>>
+  --
+  id_guest : INT <<FK>>
+  id_room : INT <<FK>>
+  * check_in_date : TIMESTAMP <<NOT NULL>> = NOW()
+  check_out_date : TIMESTAMP
+  total_cost : DECIMAL(10,2)
+}
+
+entity "xizmatlar" as xizmatlar {
+  * id_service : SERIAL <<PK>>
+  --
+  * service_name : VARCHAR(100) <<NOT NULL>>
+  * price : DECIMAL(10,2) <<NOT NULL>>
+}
+
+entity "korsatilgan_xizmatlar" as korsatilgan_xizmatlar {
+  * id_provided_service : SERIAL <<PK>>
+  --
+  id_stay : INT <<FK>>
+  id_service : INT <<FK>>
+  * quantity : INT <<NOT NULL>> = 1
+}
+
+entity "audit_jurnal" as audit_jurnal {
+  * id_audit : SERIAL <<PK>>
+  --
+  jadval_nomi : VARCHAR(50)
+  amal : VARCHAR(20)
+  foydalanuvchi : VARCHAR(50)
+  vaqt : TIMESTAMP = NOW()
+  tavsif : TEXT
+}
+
+entity "admin_profillar" as admin_profillar {
+  * id_admin : SERIAL <<PK>>
+  --
+  * login : VARCHAR(80) <<NOT NULL, UNIQUE>>
+  * password_hash : VARCHAR(255) <<NOT NULL>>
+  * display_name : VARCHAR(160) <<NOT NULL>>
+  photo_path : TEXT
+  updated_at : TIMESTAMP = NOW()
+}
+
+mehmonlar ||--o{ band_qilishlar : id_guest
+xonalar   ||--o{ band_qilishlar : id_room
+
+mehmonlar ||--o{ turarlar : id_guest
+xonalar   ||--o{ turarlar : id_room
+
+turarlar  ||--o{ korsatilgan_xizmatlar : id_stay
+xizmatlar ||--o{ korsatilgan_xizmatlar : id_service
+
+admin_profillar .. audit_jurnal : foydalanuvchi = login
+
+note bottom of band_qilishlar
+CONSTRAINT band_qilish_sana_chk
+CHECK (end_date > start_date)
+
+FK id_guest: ON DELETE SET NULL
+FK id_room:  ON DELETE SET NULL
+end note
+
+note bottom of korsatilgan_xizmatlar
+CONSTRAINT xizmat_miqdor_chk
+CHECK (quantity > 0)
+
+FK id_stay:    ON DELETE CASCADE
+FK id_service: ON DELETE SET NULL
+end note
+
+note right of admin_profillar
+Default admin:
+login = hotel_admin
+password = hotel2026
+
+Parol ochiq holda emas,
+PBKDF2 xesh ko'rinishida saqlanadi.
+end note
+
+note right of audit_jurnal
+Biznes FK yo'q. foydalanuvchi maydoni
+admin loginini matn sifatida saqlaydi.
+end note
+
+@enduml

@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.geometry.Insets?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.control.Button?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.control.Label?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.control.TableColumn?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.control.TableView?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.control.TextField?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.layout.ColumnConstraints?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.layout.GridPane?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.layout.HBox?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.layout.Region?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.layout.VBox?>
+
+<!-- Izoh: FXML interfeys elementi belgilanadi. -->
+<VBox spacing="18.0" styleClass="dashboard-page"
+      stylesheets="@../css/style.css"
+      xmlns="http://javafx.com/javafx/17.0.2"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.hotel.arm.controller.GuestsController">
+    <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+    <padding>
+        <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+        <Insets bottom="22.0" left="22.0" right="22.0" top="22.0"/>
+    <!-- Izoh: FXML elementi yopiladi. -->
+    </padding>
+
+    <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+    <HBox alignment="CENTER_LEFT" spacing="10.0" styleClass="toolbar-panel">
+        <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+        <Label styleClass="section-title" text="%nav.guests"/>
+        <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+        <Region HBox.hgrow="ALWAYS"/>
+        <!-- Izoh: Matn kiritish maydoni yaratiladi. -->
+        <TextField fx:id="searchField" prefWidth="380.0" promptText="%guest.search"/>
+        <!-- Izoh: Tugma elementi yaratiladi. -->
+        <Button onAction="#search" styleClass="primary-button" text="%btn.search"/>
+        <!-- Izoh: Tugma elementi yaratiladi. -->
+        <Button onAction="#loadGuests" text="%btn.refresh"/>
+    <!-- Izoh: FXML elementi yopiladi. -->
+    </HBox>
+
+    <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+    <HBox spacing="16.0">
+        <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+        <VBox spacing="10.0" styleClass="table-panel" HBox.hgrow="ALWAYS">
+            <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+            <HBox alignment="CENTER_LEFT" styleClass="section-header">
+                <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                <Label styleClass="section-title" text="%nav.guests"/>
+            <!-- Izoh: FXML elementi yopiladi. -->
+            </HBox>
+            <!-- Izoh: Jadval elementi yaratiladi. -->
+            <TableView fx:id="guestsTable" prefHeight="560.0">
+                <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                <columns>
+                    <!-- Izoh: Jadval ustuni yaratiladi. -->
+                    <TableColumn fx:id="fullNameColumn" prefWidth="410.0" text="%guest.name"/>
+                    <!-- Izoh: Jadval ustuni yaratiladi. -->
+                    <TableColumn fx:id="roomColumn" prefWidth="170.0" text="%room.number"/>
+                    <!-- Izoh: Jadval ustuni yaratiladi. -->
+                    <TableColumn fx:id="statusColumn" prefWidth="230.0" text="%room.status"/>
+                <!-- Izoh: FXML elementi yopiladi. -->
+                </columns>
+            <!-- Izoh: FXML elementi yopiladi. -->
+            </TableView>
+        <!-- Izoh: FXML elementi yopiladi. -->
+        </VBox>
+
+        <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+        <VBox prefWidth="430.0" spacing="16.0">
+            <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+            <VBox spacing="12.0" styleClass="dashboard-card">
+                <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                <HBox alignment="CENTER_LEFT" styleClass="section-header">
+                    <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                    <Label styleClass="section-title" text="%details.title.guest"/>
+                <!-- Izoh: FXML elementi yopiladi. -->
+                </HBox>
+                <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                <GridPane hgap="12.0" vgap="10.0">
+                    <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                    <columnConstraints>
+                        <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                        <ColumnConstraints minWidth="120.0"/>
+                        <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                        <ColumnConstraints hgrow="ALWAYS" minWidth="230.0"/>
+                    <!-- Izoh: FXML elementi yopiladi. -->
+                    </columnConstraints>
+                    <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                    <Label styleClass="field-label" text="%guest.name" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                    <!-- Izoh: Matn kiritish maydoni yaratiladi. -->
+                    <TextField fx:id="fullNameField" maxWidth="Infinity" promptText="%guest.name" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+                    <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                    <Label styleClass="field-label" text="%guest.passport" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                    <!-- Izoh: Matn kiritish maydoni yaratiladi. -->
+                    <TextField fx:id="passportField" maxWidth="Infinity" promptText="%guest.passport" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+                    <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                    <Label styleClass="field-label" text="%guest.phone" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+                    <!-- Izoh: Matn kiritish maydoni yaratiladi. -->
+                    <TextField fx:id="phoneField" maxWidth="Infinity" promptText="%guest.phone" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+                <!-- Izoh: FXML elementi yopiladi. -->
+                </GridPane>
+                <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                <HBox alignment="CENTER_RIGHT" spacing="8.0" styleClass="actions-row">
+                    <!-- Izoh: Tugma elementi yaratiladi. -->
+                    <Button onAction="#add" styleClass="primary-button" text="%btn.add"/>
+                    <!-- Izoh: Tugma elementi yaratiladi. -->
+                    <Button onAction="#edit" text="%btn.edit"/>
+                    <!-- Izoh: Tugma elementi yaratiladi. -->
+                    <Button onAction="#delete" styleClass="danger-button" text="%btn.delete"/>
+                    <!-- Izoh: Tugma elementi yaratiladi. -->
+                    <Button onAction="#clear" text="%btn.cancel"/>
+                <!-- Izoh: FXML elementi yopiladi. -->
+                </HBox>
+            <!-- Izoh: FXML elementi yopiladi. -->
+            </VBox>
+
+            <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+            <VBox spacing="12.0" styleClass="detail-panel">
+                <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                <Label styleClass="detail-title" text="%details.title.guest"/>
+                <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                <GridPane hgap="12.0" vgap="12.0">
+                    <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                    <columnConstraints>
+                        <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                        <ColumnConstraints minWidth="120.0"/>
+                        <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                        <ColumnConstraints hgrow="ALWAYS" minWidth="230.0"/>
+                    <!-- Izoh: FXML elementi yopiladi. -->
+                    </columnConstraints>
+                    <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                    <Label styleClass="detail-label" text="%guest.name" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                    <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                    <Label fx:id="detailFullNameLabel" styleClass="detail-value" wrapText="true" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+                    <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                    <Label styleClass="detail-label" text="%guest.passport" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                    <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                    <Label fx:id="detailPassportLabel" styleClass="detail-value" wrapText="true" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+                    <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                    <Label styleClass="detail-label" text="%guest.phone" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+                    <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                    <Label fx:id="detailPhoneLabel" styleClass="detail-value" wrapText="true" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+                    <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                    <Label styleClass="detail-label" text="%room.number" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+                    <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                    <Label fx:id="detailRoomLabel" styleClass="detail-value" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+                    <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                    <Label styleClass="detail-label" text="%room.type" GridPane.columnIndex="0" GridPane.rowIndex="4"/>
+                    <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                    <Label fx:id="detailRoomTypeLabel" styleClass="detail-value" wrapText="true" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+                    <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                    <Label styleClass="detail-label" text="%room.status" GridPane.columnIndex="0" GridPane.rowIndex="5"/>
+                    <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                    <Label fx:id="detailStatusLabel" styleClass="detail-value" wrapText="true" GridPane.columnIndex="1" GridPane.rowIndex="5"/>
+                <!-- Izoh: FXML elementi yopiladi. -->
+                </GridPane>
+            <!-- Izoh: FXML elementi yopiladi. -->
+            </VBox>
+        <!-- Izoh: FXML elementi yopiladi. -->
+        </VBox>
+    <!-- Izoh: FXML elementi yopiladi. -->
+    </HBox>
+<!-- Izoh: FXML elementi yopiladi. -->
+</VBox>

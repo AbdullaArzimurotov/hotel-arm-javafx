@@ -1,0 +1,93 @@
+@startuml
+left to right direction
+skinparam shadowing false
+skinparam packageStyle rectangle
+skinparam classAttributeIconSize 0
+hide empty members
+
+package "uz.hotel.arm" {
+  class HotelApp
+  class IshgaTushiruvchi
+}
+
+package "controller" {
+  class KirishController
+  class BoshController
+  class XonalarController
+  class MehmonlarController
+  class BandQilishController
+  class TurarController
+  class XizmatlarController
+  class HisobController
+}
+
+package "dao" {
+  abstract class AsosiyDao
+  class XonaDao
+  class MehmonDao
+  class BandQilishDao
+  class TurarDao
+  class XizmatDao
+  class KorsatilganXizmatDao
+}
+
+package "model" {
+  class Xona
+  class Mehmon
+  class BandQilish
+  class Turar
+  class Xizmat
+  class KorsatilganXizmat
+  class HisobQatori
+}
+
+package "util" {
+  class MaBaseUlanish
+  class TilOzgartiruvchi
+  class ChopEtish
+}
+
+HotelApp ..> KirishController : загружает FXML
+HotelApp ..> BoshController : загружает FXML
+BoshController ..> XonalarController
+BoshController ..> MehmonlarController
+BoshController ..> BandQilishController
+BoshController ..> TurarController
+BoshController ..> XizmatlarController
+BoshController ..> HisobController
+
+KirishController ..> MaBaseUlanish
+KirishController ..> TilOzgartiruvchi
+XonalarController ..> XonaDao
+MehmonlarController ..> MehmonDao
+BandQilishController ..> XonaDao
+BandQilishController ..> MehmonDao
+BandQilishController ..> BandQilishDao
+TurarController ..> BandQilishDao
+TurarController ..> MehmonDao
+TurarController ..> XonaDao
+TurarController ..> TurarDao
+TurarController ..> ChopEtish
+XizmatlarController ..> XizmatDao
+XizmatlarController ..> TurarDao
+XizmatlarController ..> KorsatilganXizmatDao
+HisobController ..> TurarDao
+HisobController ..> KorsatilganXizmatDao
+HisobController ..> ChopEtish
+
+AsosiyDao <|-- XonaDao
+AsosiyDao <|-- MehmonDao
+AsosiyDao <|-- BandQilishDao
+AsosiyDao <|-- TurarDao
+AsosiyDao <|-- XizmatDao
+AsosiyDao <|-- KorsatilganXizmatDao
+
+XonaDao ..> Xona
+MehmonDao ..> Mehmon
+BandQilishDao ..> BandQilish
+TurarDao ..> Turar
+TurarDao ..> HisobQatori
+XizmatDao ..> Xizmat
+KorsatilganXizmatDao ..> HisobQatori
+AsosiyDao ..> MaBaseUlanish
+@enduml

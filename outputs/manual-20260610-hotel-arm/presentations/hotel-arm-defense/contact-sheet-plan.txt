@@ -1,0 +1,1 @@
+20-slide sequence: cover; relevance; goal/tasks; stakeholders; stack; architecture; project structure; DB; functions; auth/audit; UI; localization/docs; workflow; logical model; physical model; use-case; testing; launch; results; conclusion. Visual system: white background, black/navy text, thin blue lines, restrained tables/cards, embedded model images.

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.geometry.Insets?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.control.Button?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.control.Label?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.control.PasswordField?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.control.TextField?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.layout.BorderPane?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.layout.HBox?>
+<!-- Izoh: JavaFX elementi import qilinadi. -->
+<?import javafx.scene.layout.VBox?>
+
+<!-- Izoh: FXML interfeys elementi belgilanadi. -->
+<BorderPane prefHeight="800.0" prefWidth="1240.0" styleClass="login-root"
+            stylesheets="@../css/style.css"
+            xmlns="http://javafx.com/javafx/17.0.2"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.hotel.arm.controller.LoginController">
+    <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+    <center>
+        <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+        <VBox alignment="CENTER" fillWidth="true" maxWidth="440.0" spacing="18.0" styleClass="login-card">
+            <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+            <padding>
+                <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+                <Insets bottom="38.0" left="38.0" right="38.0" top="38.0"/>
+            <!-- Izoh: FXML elementi yopiladi. -->
+            </padding>
+            <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+            <Label styleClass="login-eyebrow" text="%app.title"/>
+            <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+            <Label styleClass="login-title" text="%login.title"/>
+            <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+            <Label styleClass="muted-text" text="%login.subtitle" wrapText="true"/>
+            <!-- Izoh: Matn kiritish maydoni yaratiladi. -->
+            <TextField fx:id="usernameField" maxWidth="Infinity" promptText="%login.username"/>
+            <!-- Izoh: Matn kiritish maydoni yaratiladi. -->
+            <PasswordField fx:id="passwordField" maxWidth="Infinity" promptText="%login.password"/>
+            <!-- Izoh: Tugma elementi yaratiladi. -->
+            <Button defaultButton="true" maxWidth="Infinity" onAction="#handleLogin" styleClass="primary-button" text="%login.btn"/>
+            <!-- Izoh: FXML interfeys elementi belgilanadi. -->
+            <HBox alignment="CENTER_LEFT" spacing="6.0" styleClass="login-db-row">
+                <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                <Label styleClass="muted-text" text="%db.url"/>
+                <!-- Izoh: Matn ko`rsatish yorlig`i yaratiladi. -->
+                <Label fx:id="urlLabel" styleClass="muted-text"/>
+            <!-- Izoh: FXML elementi yopiladi. -->
+            </HBox>
+        <!-- Izoh: FXML elementi yopiladi. -->
+        </VBox>
+    <!-- Izoh: FXML elementi yopiladi. -->
+    </center>
+<!-- Izoh: FXML elementi yopiladi. -->
+</BorderPane>

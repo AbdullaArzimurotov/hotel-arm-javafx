@@ -1,0 +1,86 @@
+@startuml
+left to right direction
+skinparam linetype ortho
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+hide circle
+
+entity "mehmonlar" as mehmonlar {
+  * id_guest : SERIAL <<PK>>
+  --
+  * fio : VARCHAR(255)
+  * passport_data : VARCHAR(50) <<UNIQUE>>
+  phone_number : VARCHAR(20)
+}
+
+entity "xonalar" as xonalar {
+  * id_room : SERIAL <<PK>>
+  --
+  * room_number : INT <<UNIQUE>>
+  * type : VARCHAR(50)
+  * price_per_day : DECIMAL(10,2)
+  * status : VARCHAR(20)
+}
+
+entity "band_qilishlar" as band_qilishlar {
+  * id_booking : SERIAL <<PK>>
+  --
+  id_guest : INT <<FK>>
+  id_room : INT <<FK>>
+  * start_date : DATE
+  * end_date : DATE
+  * status : VARCHAR(20)
+}
+
+entity "turarlar" as turarlar {
+  * id_stay : SERIAL <<PK>>
+  --
+  id_guest : INT <<FK>>
+  id_room : INT <<FK>>
+  * check_in_date : TIMESTAMP
+  check_out_date : TIMESTAMP
+  total_cost : DECIMAL(10,2)
+}
+
+entity "xizmatlar" as xizmatlar {
+  * id_service : SERIAL <<PK>>
+  --
+  * service_name : VARCHAR(100)
+  * price : DECIMAL(10,2)
+}
+
+entity "korsatilgan_xizmatlar" as korsatilgan_xizmatlar {
+  * id_provided_service : SERIAL <<PK>>
+  --
+  id_stay : INT <<FK>>
+  id_service : INT <<FK>>
+  * quantity : INT
+}
+
+entity "audit_jurnal" as audit_jurnal {
+  * id_audit : SERIAL <<PK>>
+  --
+  jadval_nomi : VARCHAR(50)
+  amal : VARCHAR(20)
+  foydalanuvchi : VARCHAR(50)
+  vaqt : TIMESTAMP
+  tavsif : TEXT
+}
+
+mehmonlar ||--o{ band_qilishlar
+xonalar ||--o{ band_qilishlar
+mehmonlar ||--o{ turarlar
+xonalar ||--o{ turarlar
+turarlar ||--o{ korsatilgan_xizmatlar
+xizmatlar ||--o{ korsatilgan_xizmatlar
+
+note bottom of band_qilishlar
+CHECK (end_date > start_date)
+FK -> ON DELETE SET NULL
+end note
+
+note bottom of korsatilgan_xizmatlar
+CHECK (quantity > 0)
+id_stay -> ON DELETE CASCADE
+end note
+@enduml

@@ -1,0 +1,1 @@
+Sources: sample PPTX Svistuniva_Katya_RKPP_PIN_123.pptx for structure only; generated report DOCX/PDF; README.md, pom.xml, schema.sql; user-provided model screenshots.
